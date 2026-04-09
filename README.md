@@ -1,0 +1,5 @@
+def plus_one(digits):
+    num = int(.join(map(str, digits)))  
+    num += 1                              
+    return list(map(int, str(num)))       
+print(plus_one([1, 2, 3])) 
